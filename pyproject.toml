@@ -1,0 +1,20 @@
+[project]
+name = "my-langchain-app"
+version = "0.1.0"
+description = "Personal Document Q&A Bot"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=0.3.0",
+    "langchain-core>=0.3.0",
+    "langchain-groq>=0.2.0",
+    "langchain-huggingface>=0.1.0",
+    "langchain-community>=0.3.0",
+    "faiss-cpu>=1.8.0",
+    "pypdf>=4.0.0",
+    "python-docx>=1.1.0",
+    "docx2txt>=0.8",
+    "streamlit>=1.38.0",
+    "python-dotenv>=1.0.0",
+    "sentence-transformers>=5.2.2",
+]
